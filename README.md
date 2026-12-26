@@ -1,12 +1,11 @@
 ## Hi there 👋
 
-<!--
-**Luiskkj76/Luiskkj76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Luis Filipe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+Here are some parts you can like from me:
 
-- 🔭 I’m currently working on everything
-- 🌱 I’m currently learning ...
+- I’m currently working on a roblox game
+- I’m currently learning lua/luau and python
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
